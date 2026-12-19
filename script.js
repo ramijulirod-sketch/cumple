@@ -46,12 +46,12 @@ const GS=[[34,128],[70,128],[250,128],[286,128],[22,152],[58,152],[262,152],[298
 const S=[
 {id:'park',t:'CAPÍTULO 1 · EL LIBRO',y:152,o:['m','l'],p:[220,250],L:[
 ['N','Es de noche  Julian camina por la 6 de octubre.',[220,250]],
-['N','De pronto, a Andrea se le cae un libro el cuento de la.'],
+['N','De pronto, a Andrea se le cae un libro el cuento de la criada.'],
 ['M','¡Oye, se te cayó esto!',[230,260]],
 ['L','¡Gracias! Es un libro que estoy  leyendo.'],
 ['M','¿De qué trata?'],
 ['L','un régimen teocrático y autoritario surgido tras una crisis de fertilidad donde las mujeres pierden casi todos sus derechos y las pocas fértiles son obligadas a procrear para la élite.un régimen teocrático y autoritario surgido tras una crisis de fertilidad donde las mujeres pierden casi todos sus derechos y las pocas fértiles son obligadas a procrear para la élite.'],
-['?','¿Qué responde Mateo?',[
+['?','¿Qué responde Julian?',[
 ['Debe tener una triste historia.',[['M','Debe tener una triste historia. ¿Me lo prestas algún día?'],['L','¡Claro! Pero me lo devuelves, ¿eh?']]],
 ['Si la lei, te apetece comer',[['M','Si la lei, te apetece comer '],['L','que bien claro comamos']]]]],
 ['L','Te gusta la ranga?.',null,1],
@@ -96,8 +96,8 @@ const S=[
 ['M','Andrea, esta no es broma  no?'],
 ['?','¿Qué responde Andrea?',[
 ['¡Sí, claro que sí!',[['L','¡Sí, claro que sí! ¡Quiero pasar mi vida contigo!']]],
-['No.',[['L','Estoy llorando de felicidad... ¡Sí, mil veces sí!']]]]],
-['N','que mala.']]},
+['No.',[['L','que mala!']]]]],
+['N','bien.']]},
 {id:'wed',t:'CAPÍTULO 6 · EL GRAN DÍA',y:150,o:['w','v'],p:[143,177],L:[
 ['N','Llega el día más esperado. Familia y amigos se reúnen en la basilica menor del socavon.',null,1],
 ['M','Estás hermosa.'],
